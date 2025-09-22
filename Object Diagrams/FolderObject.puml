@@ -1,0 +1,114 @@
+@startuml
+object "php_Demo1:Folder" as php_Demo1 {
+    name = "php_Demo1"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "Source Files:Folder" as sourceFiles {
+    name = "Source Files"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "Include Path:Folder" as includePath {
+    name = "Include Path"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "Remote Path:Folder" as remotePath {
+    name = "Remote Path"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object ".phalcon:Folder" as phalcon {
+    name = ".phalcon"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "app:Folder" as app {
+    name = "app"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "cache:Folder" as cache {
+    name = "cache"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "public:Folder" as public {
+    name = "public"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "config:Folder" as config {
+    name = "config"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "controllers:Folder" as controllers {
+    name = "controllers"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "library:Folder" as library {
+    name = "library"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "migrations:Folder" as migrations {
+    name = "migrations"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "models:Folder" as models {
+    name = "models"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object "views:Folder" as views {
+    name = "views"
+    ArrayList<Folder>subfolders
+    ArrayList<File>files
+}
+
+object ".htaccess:File" as htaccess {
+    name = ".htaccess"
+}
+
+object ".htroute.php:File" as htrouter {
+    name = ".htrouter.php"
+}
+
+object "index.html:File" as index {
+    name = "index.html"
+}
+
+php_Demo1 *-- sourceFiles
+php_Demo1 *-- includePath
+php_Demo1 *-- remotePath
+sourceFiles *-- phalcon
+sourceFiles *-- app
+sourceFiles *-- cache
+sourceFiles *-- public
+app *-- config
+app *-- controllers
+app *-- library
+app *-- migrations
+app *-- models
+app *-- views
+sourceFiles *-- htaccess
+sourceFiles *-- htrouter
+sourceFiles *-- index
+@enduml

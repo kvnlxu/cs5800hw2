@@ -1,0 +1,21 @@
+@startuml
+object "c1Instructor:Instructor" as c1Instructor{
+    firstName = "Nima"
+    lastName = "Davarpanah"
+    officeNumber = "3-2636"
+}
+
+object "c1Textbook:Textbook" as c1Textbook{
+    author = "Robert Cecil Martin"
+    publisher = "Pearson"
+    title = "CleanCode:A Handbook of Agile Software Craftsmanship"
+}
+
+object "c1:Course" as c1{
+    ArrayList<Instructor>instructors
+    ArrayList<Textbook>textbooks
+}
+
+c1 o-- c1Instructor
+c1 o-- c1Textbook
+@enduml
